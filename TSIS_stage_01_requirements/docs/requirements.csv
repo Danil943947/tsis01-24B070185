@@ -1,0 +1,32 @@
+id,type,parent,text,priority,iteration
+FR-01,FR,,Introduce the student and provide clear navigation to all eight content sections.,high,1
+FR-02,FR,,"Display truthful education information, including KBTU, major and previous school.",high,1
+FR-03,FR,,Present selected completed subjects and learning outcomes.,high,1
+FR-04,FR,,"Describe activities, interests and achievements without unverified claims.",high,1
+FR-05,FR,,Present student projects and safe professional project links.,high,1
+FR-06,FR,,Display future study or career plans.,high,1
+FR-07,FR,,Provide a professional contact method and a short privacy statement.,high,1
+FR-08,FR,,"Switch all essential interface text, content and metadata between Kazakh, Russian and English from the main page.",high,2
+NFR-01,NFR,,Responsive layout works at 375 px and desktop widths without horizontal scrolling.,high,2
+NFR-02,NFR,,"Accessible keyboard navigation, visible focus, meaningful headings, alt text and readable contrast.",high,2
+NFR-03,NFR,,"Privacy: no phone, address, grades, private documents or private photos.",high,1
+NFR-04,NFR,,Security: public site and external assets use HTTPS; no secrets or fake login.,high,2
+NFR-05,NFR,,Performance: no unnecessary framework or external runtime dependencies; keep assets small.,high,1
+NFR-06,NFR,,"Maintainability: separate semantic HTML, CSS and translation data; meaningful commits and documentation.",high,1
+NFR-07,NFR,,Usability: navigation and language controls are discoverable and consistent at both screen sizes.,high,2
+US-01,US,FR-01,"As a visitor, I want an introduction and navigation so I can find relevant information.",high,1
+AC-01,AC,US-01,"Given the home page, When I use the navigation, Then I can reach all required sections.",high,1
+US-02,US,FR-02,"As a visitor, I want to see the student’s education so I can understand their background.",high,1
+AC-02,AC,US-02,"Given the education section, When I read it, Then it shows verified KBTU, major and previous school information.",high,1
+US-03,US,FR-03,"As a recruiter, I want a learning portfolio so I can understand the student’s skills.",high,1
+AC-03,AC,US-03,"Given the subjects section, When I read the entries, Then selected completed subjects have accurate descriptions.",high,1
+US-04,US,FR-04,"As a visitor, I want to know about activities so I can understand the student’s interests.",high,1
+AC-04,AC,US-04,"Given the activities section, When I read it, Then interests and achievements are described truthfully.",high,1
+US-05,US,FR-05,"As a recruiter, I want project descriptions so I can understand the student’s experience.",high,1
+AC-05,AC,US-05,"Given the projects section, When I inspect it, Then descriptions are accurate and any supplied public project links work.",high,1
+US-06,US,FR-06,"As a visitor, I want to know future plans so I can understand the student’s direction.",high,1
+AC-06,AC,US-06,"Given the plans section, When I read it, Then the student’s stated goals are visible.",high,1
+US-07,US,FR-07,"As a visitor, I want a safe contact option so I can reach the student without exposing private information.",high,1
+AC-07,AC,US-07,"Given the contact and privacy sections, When I inspect them, Then a professional link and privacy statement are available without sensitive details.",high,1
+US-08,US,FR-08,"As a multilingual visitor, I want to switch languages so I can read the site comfortably.",high,2
+AC-08,AC,US-08,"Given the home page, When I select KK, RU or EN, Then content, controls, document title and HTML language update consistently.",high,2
