@@ -1,0 +1,8 @@
+flowchart LR
+ Visitor --> Browser
+ Browser --> HTML[index.html]
+ HTML --> CSS[style.css]
+ HTML --> JS[script.js]
+ JS --> Dict[Translation dictionaries]
+ JS --> HTML
+ Host[InfinityFree] --> HTML

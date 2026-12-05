@@ -1,0 +1,1 @@
+Exact initial website-generation prompt was not independently preserved. The student request was "lets go" after the requirements and hosting discussion. First usable website files are archived in first_output.zip.

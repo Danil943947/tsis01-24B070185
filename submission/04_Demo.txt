@@ -1,4 +1,4 @@
-URL: https://
-Commit: v1.0
-Test credentials: see submission form / not required
-Known limitations:
+URL: https://danilkozlov.infinityfreeapp.com
+Commit: v1.0 (create tag after uploading these files)
+Test credentials: not required
+Known limitations: language resets on reload; see submission.json.

@@ -1,0 +1,9 @@
+sequenceDiagram
+ participant V as Visitor
+ participant B as Browser
+ participant J as script.js
+ V->>B: Click KK/RU/EN
+ B->>J: setLanguage(lang)
+ J->>J: Select translation dictionary
+ J->>B: Update text, metadata and aria state
+ B-->>V: Render selected language

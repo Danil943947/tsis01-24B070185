@@ -1,10 +1,6 @@
-# Testing, security and quality
+# Testing and security
+20 checks recorded in tests.csv: 20 passed and 0 failed. Local automated checks used Chromium via Playwright with the supplied CSS and JS inlined into the HTML because direct local navigation was blocked by the environment. Hosted visual evidence was supplied by the student using desktop Safari and iPhone Safari. Another person tested the site and the student reported that everything worked; individual actions and identity were not recorded. Content checks verify presence, not independent factual verification. The GitHub contact link was subsequently opened by the student, who confirmed it worked. This was a manual check, not an automated network check. No exhaustive accessibility audit or hosted automated test was conducted.
 
-## Automated checks
+Security: no form, authentication, database or insecure HTTP assets in source; public deployment uses the stated HTTPS URL. No external runtime libraries. Source backup is the repository and archive. No input validation is needed for forms because none exist; invalid language keys are ignored. DNS propagation was warned about by hosting; the student subsequently opened the site.
 
-## Manual user testing
-
-## Defects and corrections
-
-## HTTPS, input validation, secrets, authentication, failure handling, backup
-
+Defects/limitations: Russian navigation wraps at desktop width; acceptable because items remain visible. Language resets on refresh by design. No corrections are claimed unless actually applied. See tests.csv for individual outcomes.

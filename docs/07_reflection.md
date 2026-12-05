@@ -1,10 +1,10 @@
-# Reflection (400-600 words)
+# Reflection (draft for student review)
+This project started with a requirements baseline rather than with a finished website. The aim was to create a personal portfolio that could be viewed in English, Russian and Kazakh, with the same main information in each version. The requirements also made clear that the submission needed more than a working page. The source, evidence, design, tests and repository history all needed to describe the same project. I therefore used a small static website as the scope rather than trying to build a complex application with a backend.
 
-## From first prompt to launch
+The implementation uses HTML, CSS and JavaScript. HTML contains the sections and navigation, CSS provides the visual layout, and JavaScript updates the selected language. Keeping these responsibilities separate makes it easier to understand where a change belongs. A translation dictionary allows the same page structure to be reused across languages. One trade-off is that visitors need JavaScript to select Russian or Kazakh, and a page reload returns to English. For this portfolio, the simpler implementation is more important than adding persistent preferences or a framework.
 
-## What I verified
+The AI assistant helped prepare requirements, generate the prototype and explain the deployment steps. It was useful for producing the multilingual interface and suggesting how to keep the website small. However, an AI response does not establish that code actually works or that personal information is correct. The public page was opened in Safari and screenshots were taken in all three languages. The mobile screenshot showed the English page on an iPhone. Another person checked the website and reported no problems. Local browser checks were also carried out using the supplied files with CSS and JavaScript inlined to examine section markers, navigation targets, language state and narrow viewport widths. These results are different kinds of evidence, so they are recorded separately.
 
-## Remaining limitations
+Privacy was another important part of the project. The portfolio describes education, coursework, interests and projects without including a home address, phone number, grades or private documents. It uses a public GitHub profile as the contact option, and I confirmed that the link opens. There is no login, database or contact form. This avoids unnecessary handling of visitor information, although the hosting provider and external sites may still process requests under their own policies.
 
-## Next improvement
-
+There are limitations in the process and the resulting website. The design models in the final documentation describe the implemented system rather than serving as proof of earlier teacher approval. The Russian navigation can wrap to a second line on a desktop screen, and the language choice is not retained when the page reloads. A more complete accessibility review and a broader cross-browser review would be useful next steps. The project could later include verified links to selected work, but only if publication is appropriate. For now, the priority is a small, understandable website and honest documentation of what was actually tested and what still needs verification.
